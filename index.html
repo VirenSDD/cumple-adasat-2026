@@ -274,22 +274,10 @@
     color: var(--ink);
     font-family: 'Lora', serif;
     font-size: 1rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 1rem;
     transition: color 0.2s;
   }
 
   .indice-list a:hover { color: var(--gold); }
-
-  .indice-list a .chapter-num {
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-    font-size: 0.85rem;
-    color: var(--gold);
-    flex-shrink: 0;
-  }
 
   /* ── Prólogo ── */
   #prologo {
@@ -309,16 +297,6 @@
   .chapter-header {
     text-align: center;
     padding: 3.5rem 2rem 2rem;
-  }
-
-  .chapter-num-label {
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-    font-size: 0.9rem;
-    letter-spacing: 0.1em;
-    color: var(--chapter-accent, var(--gold));
-    display: block;
-    margin-bottom: 0.5rem;
   }
 
   .chapter-title {
@@ -489,15 +467,15 @@
   <div class="section-inner">
     <h2 class="indice-title">Índice</h2>
     <ul class="indice-list">
-      <li><a href="#prologo"><span class="chapter-num">Prólogo</span><span>Presentación de la obra</span></a></li>
-      <li><a href="#cap-1"><span class="chapter-num">Capítulo 1</span><span>ArropAda por el azul</span></a></li>
-      <li><a href="#cap-2"><span class="chapter-num">Capítulo 2</span><span>La lucha por el bosque artistoso</span></a></li>
-      <li><a href="#cap-3"><span class="chapter-num">Capítulo 3</span><span>Una serie de catastróficas desdichas</span></a></li>
-      <li><a href="#cap-4"><span class="chapter-num">Capítulo 4</span><span>Lo que el Lápiz se llevó</span></a></li>
-      <li><a href="#cap-5"><span class="chapter-num">Capítulo 5</span><span>Evolución</span></a></li>
-      <li><a href="#cap-6"><span class="chapter-num">Capítulo 6</span><span>Los peces en el río</span></a></li>
-      <li><a href="#cap-7"><span class="chapter-num">Capítulo 7</span><span>Recuerdo de verano</span></a></li>
-      <li><a href="#cap-8"><span class="chapter-num">Capítulo 8</span><span>El barco se va a las dos</span></a></li>
+      <li><a href="#prologo">Prólogo</a></li>
+      <li><a href="#cap-1">ArropAda por el azul</a></li>
+      <li><a href="#cap-2">La lucha por el bosque artistoso</a></li>
+      <li><a href="#cap-3">Una serie de catastróficas desdichas</a></li>
+      <li><a href="#cap-4">Lo que el Lápiz se llevó</a></li>
+      <li><a href="#cap-5">Evolución</a></li>
+      <li><a href="#cap-6">Los peces en el río</a></li>
+      <li><a href="#cap-7">Recuerdo de verano</a></li>
+      <li><a href="#cap-8">El barco se va a las dos</a></li>
     </ul>
   </div>
 </section>
@@ -512,11 +490,12 @@
   </div>
 </section>
 
+<div id="chapters-container">
+
 <!-- ════════ CAPÍTULO 1 ════════ -->
 <section id="cap-1" class="book-section chapter">
   <div class="chapter-accent-bar" style="background:var(--chapter-accent)"></div>
   <header class="chapter-header">
-    <span class="chapter-num-label">Capítulo 1</span>
     <h2 class="chapter-title">ArropAda por el azul</h2>
     <div class="chapter-line"></div>
   </header>
@@ -543,7 +522,6 @@
 <section id="cap-2" class="book-section chapter">
   <div class="chapter-accent-bar" style="background:var(--chapter-accent)"></div>
   <header class="chapter-header">
-    <span class="chapter-num-label">Capítulo 2</span>
     <h2 class="chapter-title">La lucha por el bosque artistoso</h2>
     <div class="chapter-line"></div>
   </header>
@@ -564,7 +542,6 @@
 <section id="cap-3" class="book-section chapter">
   <div class="chapter-accent-bar" style="background:var(--chapter-accent)"></div>
   <header class="chapter-header">
-    <span class="chapter-num-label">Capítulo 3</span>
     <h2 class="chapter-title">Una serie de catastróficas desdichas</h2>
     <div class="chapter-line"></div>
   </header>
@@ -583,7 +560,6 @@
 <section id="cap-4" class="book-section chapter">
   <div class="chapter-accent-bar" style="background:var(--chapter-accent)"></div>
   <header class="chapter-header">
-    <span class="chapter-num-label">Capítulo 4</span>
     <h2 class="chapter-title">Lo que el Lápiz se llevó</h2>
     <div class="chapter-line"></div>
   </header>
@@ -632,7 +608,6 @@
 <section id="cap-5" class="book-section chapter">
   <div class="chapter-accent-bar" style="background:var(--chapter-accent)"></div>
   <header class="chapter-header">
-    <span class="chapter-num-label">Capítulo 5</span>
     <h2 class="chapter-title">Evolución</h2>
     <div class="chapter-line"></div>
   </header>
@@ -658,7 +633,6 @@
 <section id="cap-6" class="book-section chapter">
   <div class="chapter-accent-bar" style="background:var(--chapter-accent)"></div>
   <header class="chapter-header">
-    <span class="chapter-num-label">Capítulo 6</span>
     <h2 class="chapter-title">Los peces en el río</h2>
     <div class="chapter-line"></div>
   </header>
@@ -684,7 +658,6 @@
 <section id="cap-7" class="book-section chapter">
   <div class="chapter-accent-bar" style="background:var(--chapter-accent)"></div>
   <header class="chapter-header">
-    <span class="chapter-num-label">Capítulo 7</span>
     <h2 class="chapter-title">Recuerdo de verano</h2>
     <div class="chapter-line"></div>
   </header>
@@ -705,7 +678,6 @@
 <section id="cap-8" class="book-section chapter">
   <div class="chapter-accent-bar" style="background:var(--chapter-accent)"></div>
   <header class="chapter-header">
-    <span class="chapter-num-label">Capítulo 8</span>
     <h2 class="chapter-title">El barco se va a las dos</h2>
     <div class="chapter-line"></div>
   </header>
@@ -807,6 +779,8 @@
   </div>
 </section>
 
+</div><!-- /#chapters-container -->
+
 <!-- ════════ COLOFÓN ════════ -->
 <footer id="colofon">
   <span class="big">Feliz cumpleaños, Adasat ✦</span>
@@ -814,7 +788,34 @@
 </footer>
 
 <script>
-  // ── Scroll reveal ──
+  // ── Shuffle chapters (Fisher-Yates) ──
+  const container = document.getElementById('chapters-container');
+  const chapters = Array.from(container.children);
+  for (let i = chapters.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [chapters[i], chapters[j]] = [chapters[j], chapters[i]];
+  }
+  chapters.forEach(c => container.appendChild(c));
+
+  // Reorder nav dots to match shuffled chapter order
+  const navEl = document.getElementById('nav-dots');
+  const allDots = Array.from(navEl.querySelectorAll('.nav-dot'));
+  const chapterDots = allDots.slice(3); // first 3 are cover, indice, prologo
+  const dotMap = {};
+  chapterDots.forEach(d => { dotMap[d.dataset.target] = d; });
+  chapterDots.forEach(d => d.remove());
+  chapters.forEach(c => { if (dotMap[c.id]) navEl.appendChild(dotMap[c.id]); });
+
+  // Reorder Índice list to match shuffled chapter order
+  const indiceList = document.querySelector('.indice-list');
+  const liByTarget = {};
+  indiceList.querySelectorAll('a[href^="#cap-"]').forEach(a => {
+    liByTarget[a.getAttribute('href').slice(1)] = a.closest('li');
+  });
+  Object.values(liByTarget).forEach(li => li.remove());
+  chapters.forEach(c => { if (liByTarget[c.id]) indiceList.appendChild(liByTarget[c.id]); });
+
+  // ── Scroll reveal — trigger 200px early so lazy images have time to load ──
   const sections = document.querySelectorAll('.book-section');
   const revealObs = new IntersectionObserver((entries) => {
     entries.forEach(e => {
@@ -823,7 +824,7 @@
         revealObs.unobserve(e.target);
       }
     });
-  }, { threshold: 0.08 });
+  }, { threshold: 0.05, rootMargin: '0px 0px 200px 0px' });
   sections.forEach(s => revealObs.observe(s));
 
   // ── Floating nav dots ──
